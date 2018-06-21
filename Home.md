@@ -15,8 +15,9 @@
 ```
 * 미션이 구현된 유즈맵은 ./data/Maps/Training/에 위치합니다.
 * 유즈맵 게임을 자동으로 계속 돌리면서 MagiBot을 개선합니다.
-
-| 맵 이름 | 설명 | 제한 프레임 | 최고점수 | 영상 |
-|---|---|---|---|---|
-| Marine1_vs_Zergling1 | 마린 1마리 vs 저글링 1마리 전투. 적군 저글링이 Attack Move로 이동하던 도중에 아군 마린을 만난 상황. | 500 | 40000251 | https://youtu.be/Drt7vwkpMUI |
-| Marine1_vs_Zealot1 | 마린 1마리 vs 질럿 1마리 전투. 적군 질럿이 Attack Move로 이동하던 도중에 아군 마린을 만난 상황. | 1500 | 40000595 | https://youtu.be/uueuenqu5Ss |
+  * Marine1_vs_Zergling1
+    마린 1마리 vs 저글링 1마리 전투. 적군 저글링이 Attack Move로 이동하던 도중에 아군 마린을 만난 상황.
+    https://youtu.be/Drt7vwkpMUI
+  * Marine1_vs_Zealot1
+    마린 1마리 vs 질럿 1마리 전투. 적군 질럿이 Attack Move로 이동하던 도중에 아군 마린을 만난 상황.
+    https://youtu.be/uueuenqu5Ss
