@@ -21,3 +21,6 @@
   * Marine1_vs_Zealot1
     마린 1마리 vs 질럿 1마리 전투. 적군 질럿이 Attack Move로 이동하던 도중에 아군 마린을 만난 상황.
     https://youtu.be/uueuenqu5Ss
+
+## 유튜브 채널
+ * 정현명: https://www.youtube.com/user/superwiss/videos
