@@ -24,3 +24,8 @@
 
 ## 유튜브 채널
  * 정현명: https://www.youtube.com/user/superwiss/videos
+
+## 기타 문서들
+Wiki로 표현하기 힘든 문서는 구글 드라이브(Google Sheet, Google Slides 등)로 공유합니다.
+ * 로직 설명 문서
+   https://docs.google.com/spreadsheets/d/1Rotl5yYNvGdCKlM0F5If3aNgcQBD9DYmYPeZapgkrjE/edit?usp=sharing
