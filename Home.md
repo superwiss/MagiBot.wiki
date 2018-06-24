@@ -14,13 +14,10 @@
 [2018-06-22 04:07:19.343] [INFO ] [  905] 	 Killed enemy units count: 1
 ```
 * 미션이 구현된 유즈맵은 ./data/Maps/Training/에 위치합니다.
-* 유즈맵 게임을 자동으로 계속 돌리면서 MagiBot을 개선합니다.
-  * Marine1_vs_Zergling1
-    마린 1마리 vs 저글링 1마리 전투. 적군 저글링이 Attack Move로 이동하던 도중에 아군 마린을 만난 상황.
-    https://youtu.be/Drt7vwkpMUI
-  * Marine1_vs_Zealot1
-    마린 1마리 vs 질럿 1마리 전투. 적군 질럿이 Attack Move로 이동하던 도중에 아군 마린을 만난 상황.
-    https://youtu.be/uueuenqu5Ss
+* 유즈맵 게임을 자동으로 반복해서 돌리면서 반복 훈련합니다. 훈련 결과는 Google Sheet에 집계합니다.
+  * 자동 훈련하는 동영상 보기: https://youtu.be/YEKIsTt1QAc
+  * 훈련 결과 데이터 보기: https://docs.google.com/spreadsheets/d/14icWC47cNzOezARaGCk41UQ-LPo6ZSarKlJp8U_U32s/edit?usp=sharing
+ 
 
 ## 유튜브 채널
  * 정현명: https://www.youtube.com/user/superwiss/videos
