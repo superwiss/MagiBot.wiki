@@ -16,8 +16,8 @@
 * 미션이 구현된 유즈맵은 ./data/Maps/Training/에 위치합니다.
 * 유즈맵 게임을 자동으로 반복해서 돌리면서 반복 훈련합니다. 훈련 결과는 Google Sheet에 집계합니다.
   * 자동 훈련하는 동영상 보기: https://youtu.be/YEKIsTt1QAc
+  * 새로운 훈련 유즈맵 생성 / 등록하는 방법 설정: https://youtu.be/UHqRonBhHcg
   * 훈련 결과 데이터 보기: https://docs.google.com/spreadsheets/d/14icWC47cNzOezARaGCk41UQ-LPo6ZSarKlJp8U_U32s/edit?usp=sharing
- 
 
 ## 유튜브 채널
  * 정현명: https://www.youtube.com/user/superwiss/videos
